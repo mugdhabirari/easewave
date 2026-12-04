@@ -2,6 +2,9 @@
 
 **Silicon Valley Innovation Challenge 2025 · 2nd place among ~150 teams**
 
+**Live site:** https://mugdhabirari.github.io/easewave/ ·
+**Repository:** https://github.com/mugdhabirari/easewave
+
 EaseWave is a women's health product concept built from customer discovery,
 not from a feature list. I surveyed 45 women about menstrual pain management,
 turned what they said about usability, pain relief, and personalization into
@@ -97,7 +100,7 @@ data roles.
 | `data/market-comps.csv` | Competitor pricing data with sources (checked Dec 1, 2026) |
 | `data/published-evidence.csv` | Published-evidence metrics with sources |
 | `data/survey-instrument.md` | Survey instrument outline + results template |
-| `docs/index.html` | One-page portfolio site (GitHub Pages / Vercel ready) |
+| `docs/index.html` | One-page portfolio site, live at mugdhabirari.github.io/easewave |
 
 ## A note on evidence
 
