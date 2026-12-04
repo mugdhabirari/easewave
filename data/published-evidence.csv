@@ -1,0 +1,26 @@
+topic,metric,value,population_or_n,source,year,url_or_doi
+Problem size,Primary dysmenorrhea prevalence,50-90%,Menstruating individuals (review background),Ahmed et al. Medicine,2026,https://pubmed.ncbi.nlm.nih.gov/41790650/
+Problem size,Dysmenorrhea prevalence range,16-91% (severe pain 2-29%),Women of reproductive age (15 studies),Ju Jones & Mishra Epidemiologic Reviews,2014,https://pubmed.ncbi.nlm.nih.gov/24284871/
+Problem size,Pooled worldwide prevalence,71.3% (95% CI 68.7-73.8),336 studies 70 countries (high heterogeneity low certainty),PAIN systematic review and meta-analysis,2025,DOI: 10.1097/j.pain.0000000000003768
+Problem size,Dysmenorrhea under age 25,Around three quarters,Young women under 25,Armour et al. PLoS ONE,2019,https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0220103
+Unmet need,Self-care use,55%,12526 young women (24 studies),Armour et al. PLoS ONE,2019,https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0220103
+Unmet need,Non-pharmaceutical self-care,51.8%,12526 young women,Armour et al. PLoS ONE,2019,https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0220103
+Unmet need,Pharmaceutical self-care,48%,12526 young women,Armour et al. PLoS ONE,2019,https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0220103
+Unmet need,Paracetamol insufficient relief,Almost half of users,Paracetamol users (28.7% of sample),Armour et al. PLoS ONE,2019,https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0220103
+Unmet need,Saw a doctor for period pain,11%,12526 young women,Armour et al. PLoS ONE,2019,https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0220103
+Unmet need,NSAID analgesia failure,About 18%,Women with primary dysmenorrhea (cited figure),Yuan et al. Frontiers in Medicine,2026,DOI: 10.3389/fmed.2025.1730505
+User behavior,Complementary/alternative therapy use,68.8%,202 female medical students (KEMU),BMC Women's Health KEMU study,2025,https://link.springer.com/article/10.1186/s12905-025-03777-1
+User behavior,Hot compress use,53.6%,202 female medical students,BMC Women's Health KEMU study,2025,https://link.springer.com/article/10.1186/s12905-025-03777-1
+User behavior,Reason for non-drug therapy: reduce analgesics,58%,CAT users in KEMU survey,BMC Women's Health KEMU study,2025,https://link.springer.com/article/10.1186/s12905-025-03777-1
+User behavior,Reason for non-drug therapy: safety,38.3%,CAT users in KEMU survey,BMC Women's Health KEMU study,2025,https://link.springer.com/article/10.1186/s12905-025-03777-1
+TENS efficacy,Pain reduction (VAS mean difference),-1.97 (p=.0009),13 RCTs 779 patients,Ahmed et al. Medicine,2026,https://pubmed.ncbi.nlm.nih.gov/41790650/
+TENS efficacy,Pain relief duration (SMD),0.78 (p<.00001),13 RCTs 779 patients,Ahmed et al. Medicine,2026,https://pubmed.ncbi.nlm.nih.gov/41790650/
+TENS efficacy,Ibuprofen use reduction (MD),-1.29 (p=.04),13 RCTs 779 patients,Ahmed et al. Medicine,2026,https://pubmed.ncbi.nlm.nih.gov/41790650/
+TENS efficacy,Needed pain medication vs placebo (RR),0.43,9 RCTs 530 women,Benduch et al. Pain Management,2026,http://pubmed.ncbi.nlm.nih.gov/41383135/
+TENS efficacy,TENS vs sham pain (SMD),1.384 (p=.002),Meta-analysis to Apr 2020,Explore systematic review,2022,https://pubmed.ncbi.nlm.nih.gov/32917532/
+Heat efficacy,Heat vs no treatment 3 months (WMD 10cm VAS),-1.85 cm,25 RCTs 2393 females,Yuan et al. Frontiers in Medicine,2026,DOI: 10.3389/fmed.2025.1730505
+Heat efficacy,Heat vs no treatment 24h (WMD),-3.52 cm,3 RCTs 248 females,Yuan et al. Frontiers in Medicine,2026,DOI: 10.3389/fmed.2025.1730505
+Heat efficacy,Heat vs NSAIDs 3 months (WMD),-1.10 cm,22 RCTs 1938 females,Yuan et al. Frontiers in Medicine,2026,DOI: 10.3389/fmed.2025.1730505
+Heat efficacy,Adverse effects vs NSAIDs (RR),0.30,8 RCTs 728 females,Yuan et al. Frontiers in Medicine,2026,DOI: 10.3389/fmed.2025.1730505
+Heat efficacy,Heating pad vs analgesic (SMD),-0.72,2 RCTs n=274,Jo & Lee Scientific Reports,2018,DOI: 10.1038/s41598-018-34303-z
+Heat efficacy,Heat vs no treatment (MD VAS),-4.04,n=132,Jo & Lee Scientific Reports,2018,DOI: 10.1038/s41598-018-34303-z
